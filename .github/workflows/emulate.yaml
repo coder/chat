@@ -30,7 +30,7 @@ jobs:
           node-version: 22
 
       - name: Install mise-pinned toolchain
-        uses: jdx/mise-action@6be3c7ed4c21d4f76b208d351d95aac273ebb76d # v5.2.4
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
 
       - name: Start emulate
         run: |
